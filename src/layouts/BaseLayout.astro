@@ -30,6 +30,7 @@ const pageTitle = title === SITE_TITLE ? `${SITE_TITLE} — 한동건의 개발 
 const canonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site);
 const socialImage = new URL(image, Astro.site);
 const usesDefaultSocialImage = image === '/og-default.png';
+const analyticsToken = import.meta.env.PROD && import.meta.env.CLOUDFLARE_WEB_ANALYTICS_TOKEN;
 const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -92,5 +93,13 @@ const websiteSchema = {
       <slot />
     </main>
     <Footer />
+    {analyticsToken && (
+      <script
+        is:inline
+        type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: analyticsToken })}
+      ></script>
+    )}
   </body>
 </html>
