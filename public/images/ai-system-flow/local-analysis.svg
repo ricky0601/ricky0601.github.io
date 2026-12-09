@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 406" role="img" aria-labelledby="title desc">
+  <title id="title">ai-system-flow 동작 개념도</title>
+  <desc id="desc">작업 중인 로컬 폴더에서 분석할 파일을 고른다. Codex 또는 Claude Code가 파일을 분석하고 결과는 로컬 웹뷰에 표시된다.</desc>
+  <rect x="1" y="1" width="678" height="404" rx="26" fill="#101927" stroke="#33445a" stroke-width="2"/>
+  <g font-family="system-ui, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <text x="34" y="55" fill="#f1f5f9" font-size="28" font-weight="700">ai-system-flow</text>
+    <text x="646" y="53" fill="#a5b7cc" font-size="20" text-anchor="end">동작 개념도</text>
+    <g stroke="#8fa8c3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M340 158v28m-7-8 7 8 7-8M340 263v28m-7-8 7 8 7-8"/>
+    </g>
+    <g font-size="25" font-weight="700">
+      <rect x="34" y="84" width="612" height="74" rx="14" fill="#1c2d43" stroke="#36516d"/>
+      <text x="57" y="130" fill="#c4e0ff">01</text><text x="111" y="130" fill="#f1f5f9">작업 중인 프로젝트 폴더</text>
+      <rect x="34" y="189" width="612" height="74" rx="14" fill="#312746" stroke="#604c7a"/>
+      <text x="57" y="235" fill="#e5cbff">02</text><text x="111" y="235" fill="#f1f5f9">Codex 또는 Claude Code 분석</text>
+      <rect x="34" y="294" width="612" height="74" rx="14" fill="#153a35" stroke="#34695f"/>
+      <text x="57" y="340" fill="#a6f3d9">03</text><text x="111" y="340" fill="#f1f5f9">로컬 웹뷰에서 흐름 확인</text>
+    </g>
+  </g>
+</svg>
